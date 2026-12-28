@@ -1,0 +1,29 @@
+{
+  "name": "lab10-web",
+  "version": "1.0.0",
+  "description": "CSE343 Lab 10 - Dockerized Express + MongoDB Posts API with CI/CD and Railway deployment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest"
+  },
+  "keywords": [
+    "express",
+    "mongodb",
+    "docker",
+    "railway",
+    "github-actions"
+  ],
+  "author": "Seif Emad Eldin Sallam <24p0386@eng.asu.edu.eg>",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.3.0",
+    "mongodb": "^6.20.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
